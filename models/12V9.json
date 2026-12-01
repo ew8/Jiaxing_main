@@ -5,7 +5,7 @@
   "displayName": "6FM9  (12V9AH)",
   "model": "6FM9 (12V9AH)",
   "declarationModelNo": "6-FM-9  12V9",
-  "nominalVoltage": "12V9",
+  "nominalVoltage": "12V",
   "ratedCapacity": "9Ah",
   "batterySize": "150x66x100",
   "batteryWeight": "2.1",
