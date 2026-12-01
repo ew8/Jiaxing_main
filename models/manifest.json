@@ -37,6 +37,14 @@
         "3FM4 (6V4AH)"
       ]
     },
+    "6V7": {
+      "id": "6v7",
+      "file": "./models/6V7.json",
+      "aliases": [
+        "6V7",
+        "6v7"
+      ]
+    },
     "12V7": {
       "id": "12v7",
       "file": "./models/12V7.json",
