@@ -5,7 +5,7 @@
   "displayName": "12FM7  (24V7AH)",
   "model": "12FM7 (24V7AH)",
   "declarationModelNo": "12-FM-7  24V7",
-  "nominalVoltage": "24V7",
+  "nominalVoltage": "24V",
   "ratedCapacity": "7Ah",
   "batterySize": "187x102x100",
   "batteryWeight": "3.8",
