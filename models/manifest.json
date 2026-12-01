@@ -109,6 +109,14 @@
         "12v9SX"
       ]
     },
+    "12V9Z": {
+      "id": "12v9Z",
+      "file": "./models/12V9Z.json",
+      "aliases": [
+        "12V9Z",
+        "12v9Z"
+      ]
+    },
     "12V4.5": {
       "id": "12v4-5",
       "file": "./models/12V4.5.json",
