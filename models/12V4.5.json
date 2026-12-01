@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "12v4.5",
+  "pageTitle": "6FM4.5 (12V4.5AH)",
+  "displayName": "6FM4.5 (12V4.5AH)",
+  "model": "6FM4.5 (12V4.5AH)",
+  "declarationModelNo": "6-FM-4.5  12V4.5",
+  "nominalVoltage": "12V",
+  "ratedCapacity": "4.5Ah",
+  "batterySize": "89x69.2x105.2",
+  "batteryWeight": "1.33",
+  "materials": {
+    "columns": [
+      "Chemical Name",
+      "CAS-No.",
+      "Concentration/weight by weight(% wt)"
+    ],
+    "rows": [
+      {
+        "chemical": "Lead(Pb,PbO₂,PbSO₄)",
+        "cas": "7439-92-1",
+        "concentration": "About 70%"
+      },
+      {
+        "chemical": "Sulfuric Acid",
+        "cas": "7664-93-9",
+        "concentration": "About 20%"
+      },
+      {
+        "chemical": "Container (ABS)",
+        "cas": "9003-56-9",
+        "concentration": "About 5%"
+      },
+      {
+        "chemical": "Fiberglass Separator",
+        "cas": "65997-17-3",
+        "concentration": "About 5%"
+      }
+    ]
+  }
+}
