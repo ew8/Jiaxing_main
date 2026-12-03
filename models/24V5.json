@@ -5,7 +5,7 @@
   "displayName": "12FM5  (24V5AH)",
   "model": "12FM5 (24V5AH)",
   "declarationModelNo": "12-FM-5  24V5",
-  "nominalVoltage": "24V5",
+  "nominalVoltage": "24V",
   "ratedCapacity": "5Ah",
   "batterySize": "187x102x100",
   "batteryWeight": "3.0",
