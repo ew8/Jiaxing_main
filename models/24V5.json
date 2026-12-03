@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "24V5",
+  "pageTitle": "12FM5 (24V5AH)",
+  "displayName": "12FM5  (24V5AH)",
+  "model": "12FM5 (24V5AH)",
+  "declarationModelNo": "12-FM-5  24V5",
+  "nominalVoltage": "24V5",
+  "ratedCapacity": "5Ah",
+  "batterySize": "187x102x100",
+  "batteryWeight": "3.0",
+  "materials": {
+    "columns": [
+      "Chemical Name",
+      "CAS-No.",
+      "Concentration/weight by weight(% wt)"
+    ],
+    "rows": [
+      {
+        "chemical": "Lead(Pb,PbO₂,PbSO₄)",
+        "cas": "7439-92-1",
+        "concentration": "About 70%"
+      },
+      {
+        "chemical": "Sulfuric Acid",
+        "cas": "7664-93-9",
+        "concentration": "About 20%"
+      },
+      {
+        "chemical": "Container (ABS)",
+        "cas": "9003-56-9",
+        "concentration": "About 5%"
+      },
+      {
+        "chemical": "Fiberglass Separator",
+        "cas": "65997-17-3",
+        "concentration": "About 5%"
+      }
+    ]
+  }
+}
