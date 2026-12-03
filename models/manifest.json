@@ -149,6 +149,14 @@
         "12v4.5-4"
       ]
     },
+    "12V4.5-4WH": {
+      "id": "12v4-5-4WH",
+      "file": "./models/12V4.5-4WH.json",
+      "aliases": [
+        "12V4.5-4WH",
+        "12v4.5-4WH"
+      ]
+    },
     "24V7Z": {
       "id": "24v7Z",
       "file": "./models/24V7Z.json",
