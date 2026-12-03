@@ -45,6 +45,14 @@
         "6v4.5"
       ]
     },
+    "6V4": {
+      "id": "6v4",
+      "file": "./models/6V4.json",
+      "aliases": [
+        "6V4",
+        "6v4"
+      ]
+    },
     "6V7": {
       "id": "6v7",
       "file": "./models/6V7.json",
