@@ -133,6 +133,14 @@
         "12v9Z"
       ]
     },
+    "12V9WH": {
+      "id": "12v9WH",
+      "file": "./models/12V9WH.json",
+      "aliases": [
+        "12V9WH",
+        "12v9WH"
+      ]
+    },
     "12V4.5": {
       "id": "12v4-5",
       "file": "./models/12V4.5.json",
