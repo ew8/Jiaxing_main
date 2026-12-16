@@ -8,7 +8,7 @@
   "nominalVoltage": "24V",
   "ratedCapacity": "14Ah",
   "batterySize": "192x151x99",
-  "batteryWeight": "6.25",
+  "batteryWeight": "6.35",
   "materials": {
     "columns": [
       "Chemical Name",
