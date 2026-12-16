@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "24V10",
+  "pageTitle": "12FM10 (24V10AH)",
+  "displayName": "12FM10  (24V10AH)",
+  "model": "12FM10 (24V10AH)",
+  "declarationModelNo": "12-FM-10  24V10Ah",
+  "nominalVoltage": "24V",
+  "ratedCapacity": "10Ah",
+  "batterySize": "192x151x99",
+  "batteryWeight": "5.65",
+  "materials": {
+    "columns": [
+      "Chemical Name",
+      "CAS-No.",
+      "Concentration/weight by weight(% wt)"
+    ],
+    "rows": [
+      {
+        "chemical": "Lead(Pb,PbO₂,PbSO₄)",
+        "cas": "7439-92-1",
+        "concentration": "About 70%"
+      },
+      {
+        "chemical": "Sulfuric Acid",
+        "cas": "7664-93-9",
+        "concentration": "About 20%"
+      },
+      {
+        "chemical": "Container (ABS)",
+        "cas": "9003-56-9",
+        "concentration": "About 5%"
+      },
+      {
+        "chemical": "Fiberglass Separator",
+        "cas": "65997-17-3",
+        "concentration": "About 5%"
+      }
+    ]
+  }
+}
