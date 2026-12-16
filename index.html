@@ -5,6 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Model Document Generator</title>
   <style>
+    @font-face {
+      font-family: "Carlito";
+      font-style: normal;
+      font-weight: 400;
+      font-display: block;
+      src: url("./assets/fonts/carlito-latin-ext-400.woff2") format("woff2");
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+      font-family: "Carlito";
+      font-style: normal;
+      font-weight: 400;
+      font-display: block;
+      src: url("./assets/fonts/carlito-latin-400.woff2") format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+      font-family: "Carlito";
+      font-style: normal;
+      font-weight: 700;
+      font-display: block;
+      src: url("./assets/fonts/carlito-latin-ext-700.woff2") format("woff2");
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
+    @font-face {
+      font-family: "Carlito";
+      font-style: normal;
+      font-weight: 700;
+      font-display: block;
+      src: url("./assets/fonts/carlito-latin-700.woff2") format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
     :root {
       --paper-width: 595.3pt;
       --paper-height: 841.9pt;
@@ -24,6 +60,8 @@
     body {
       margin: 0;
       min-height: 100%;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
     }
 
     body {
@@ -31,7 +69,7 @@
         linear-gradient(180deg, rgba(255, 255, 255, 0.72), transparent 220px),
         var(--canvas);
       color: var(--ink);
-      font-family: Calibri, "Segoe UI", Arial, sans-serif;
+      font-family: "Carlito", Calibri, "Segoe UI", Arial, sans-serif;
     }
 
     button {
@@ -169,6 +207,8 @@
       line-height: 1.35;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
     }
 
     .paper[aria-busy="true"] {
@@ -394,61 +434,43 @@
       margin: 0 0 6pt;
     }
 
-    #page-2 {
+    .continuation-page {
       font-size: 12.28pt;
       line-height: 1.46;
     }
 
-    #page-2 .section-title {
+    .continuation-page .section-title {
       font-size: 14.7pt;
       margin-bottom: 10pt;
     }
 
-    #page-2 .section-title.tight {
+    .continuation-page .section-title.tight {
       margin-top: 15pt;
     }
 
-    #page-2 .plain {
+    .continuation-page .plain {
       margin-bottom: 9pt;
     }
 
-    #page-2 .arrow-list > li {
+    .continuation-page .arrow-list > li {
       margin-bottom: 8.5pt;
     }
 
-    #page-2 .subhead {
+    .continuation-page .subhead {
       margin: 10pt 0 6pt;
       font-size: 12.5pt;
     }
 
-    #page-2 .bullet-list {
-      margin-bottom: 10pt;
-    }
-
-    #page-2 .bullet-list li {
-      margin-bottom: 6pt;
-    }
-
-    #page-3 {
-      font-size: 12.7pt;
-      line-height: 1.46;
-    }
-
-    #page-3 .subhead {
-      margin: 11pt 0 6.5pt;
-      font-size: 13pt;
-    }
-
-    #page-3 .subhead:first-child {
+    .continuation-page .subhead:first-child {
       margin-top: 0;
     }
 
-    #page-3 .bullet-list {
-      margin-bottom: 11pt;
+    .continuation-page .bullet-list {
+      margin-bottom: 10pt;
     }
 
-    #page-3 .bullet-list li {
-      margin-bottom: 6.5pt;
+    .continuation-page .bullet-list li {
+      margin-bottom: 6pt;
     }
 
     .state-panel {
@@ -686,7 +708,7 @@
           </table>
         </section>
 
-        <section class="paper page-flow" id="page-2" data-page="2" aria-label="Page 2">
+        <template id="flow-content-template">
           <h2 class="section-title">3. EU Conformity Declaration</h2>
           <p class="plain">We, Certify and declare under our sole responsibility that the following apparatus:</p>
           <ul class="arrow-list">
@@ -753,9 +775,6 @@
             Lead-Acid Batteries" (HJ 519-2020) issued by the Ministry of Ecology and Environment, industrial enterprises must strictly
             comply with the following standards when managing waste batteries:
           </p>
-        </section>
-
-        <section class="paper page-flow" id="page-3" data-page="3" aria-label="Page 3">
           <p class="subhead">①. Standardized Storage in Designated Areas within the Plant and Proper Labeling:</p>
           <ul class="bullet-list">
             <li>
@@ -819,7 +838,7 @@
               firefighting equipment suitable for both electrical and chemical fires.
             </li>
           </ul>
-        </section>
+        </template>
       </div>
     </div>
 
@@ -870,7 +889,6 @@
       const DIAGNOSTICS_KEY = "modelPageDiagnosticsText";
       const MAX_DIAGNOSTICS = 40;
       const MAX_BODY_PREVIEW = 240;
-      const PAGE_COUNT = 3;
       const FIELD_SUFFIXES = {
         ratedCapacity: " @20Hr，25℃",
         batterySize: "mm",
@@ -883,7 +901,7 @@
       const printButton = document.getElementById("print-button");
       const stage = document.getElementById("paper-stage");
       const paperStack = document.getElementById("paper-stack");
-      const papers = Array.from(document.querySelectorAll(".paper"));
+      const flowTemplate = document.getElementById("flow-content-template");
       const statePanel = document.getElementById("state-panel");
       const stateTitle = document.getElementById("state-title");
       const stateMessage = document.getElementById("state-message");
@@ -896,6 +914,7 @@
       let manifest = null;
       let modelConfig = null;
       let batchValue = "";
+      let papers = [];
       let renderReady = false;
       let pendingPdfFile = null;
       let downloadHelpReturnFocus = null;
@@ -1132,8 +1151,11 @@
           document.getElementById("field-weight"),
           String(config.batteryWeight).trim() + FIELD_SUFFIXES.batteryWeight
         );
+        const declarationModel =
+          document.getElementById("field-declaration-model") ||
+          flowTemplate.content.querySelector("#field-declaration-model");
         setText(
-          document.getElementById("field-declaration-model"),
+          declarationModel,
           config.declarationModelNo
         );
         renderMaterials(config.materials);
@@ -1161,7 +1183,15 @@
       }
 
       async function waitForAssets() {
-        await document.fonts.ready;
+        if (document.fonts) {
+          if (typeof document.fonts.load === "function") {
+            await Promise.all([
+              document.fonts.load('400 12.28pt "Carlito"'),
+              document.fonts.load('700 12.28pt "Carlito"')
+            ]);
+          }
+          await document.fonts.ready;
+        }
         await Promise.all(
           Array.from(document.querySelectorAll(".paper img")).map(function (image) {
             if (image.complete && image.naturalWidth > 0) {
@@ -1170,6 +1200,196 @@
             return waitForImage(image.currentSrc || image.src);
           })
         );
+      }
+
+      function createFlowBlocks() {
+        const blocks = [];
+        let listNumber = 0;
+
+        Array.from(flowTemplate.content.children).forEach(function (element) {
+          if (element.tagName === "UL" || element.tagName === "OL") {
+            listNumber += 1;
+            const listId = "flow-list-" + listNumber;
+            Array.from(element.children).forEach(function (item) {
+              if (item.tagName !== "LI") {
+                return;
+              }
+              blocks.push({
+                type: "list-item",
+                listTag: element.tagName.toLowerCase(),
+                listClass: element.className,
+                listId: listId,
+                node: item.cloneNode(true)
+              });
+            });
+            return;
+          }
+
+          blocks.push({
+            type: "element",
+            node: element.cloneNode(true)
+          });
+        });
+
+        return blocks;
+      }
+
+      function groupFlowBlocks(blocks) {
+        const groups = [];
+        let pending = [];
+        let index = 0;
+
+        while (index < blocks.length) {
+          const block = blocks[index];
+          const isHeading =
+            block.type === "element" &&
+            block.node.matches("h1, h2, h3, h4, h5, h6, .subhead, .section-title");
+          const isLeadParagraph =
+            block.type === "element" && block.node.matches("p.plain");
+
+          if (isHeading || isLeadParagraph) {
+            pending.push(block);
+            index += 1;
+            continue;
+          }
+
+          if (block.type === "list-item") {
+            const group = pending.concat(block);
+            pending = [];
+            const listId = block.listId;
+            index += 1;
+            while (
+              index < blocks.length &&
+              blocks[index].type === "list-item" &&
+              blocks[index].listId === listId
+            ) {
+              group.push(blocks[index]);
+              index += 1;
+            }
+            groups.push(group);
+            continue;
+          }
+
+          if (pending.length) {
+            groups.push(pending.concat(block));
+            pending = [];
+          } else {
+            groups.push([block]);
+          }
+          index += 1;
+        }
+
+        if (pending.length) {
+          groups.push(pending);
+        }
+
+        return groups;
+      }
+
+      function createContinuationPage() {
+        const pageNumber = paperStack.querySelectorAll(".paper").length + 1;
+        const page = document.createElement("section");
+        page.className = "paper page-flow continuation-page";
+        page.id = "page-" + pageNumber;
+        page.dataset.page = String(pageNumber);
+        page.dataset.generatedPage = "true";
+        page.setAttribute("aria-label", "Page " + pageNumber);
+        paperStack.appendChild(page);
+        return page;
+      }
+
+      function appendFlowBlock(page, block) {
+        if (block.type === "list-item") {
+          let list = page.lastElementChild;
+          if (!list || list.dataset.flowListId !== block.listId) {
+            list = document.createElement(block.listTag);
+            if (block.listClass) {
+              list.className = block.listClass;
+            }
+            list.dataset.flowListId = block.listId;
+            page.appendChild(list);
+          }
+          list.appendChild(block.node.cloneNode(true));
+          return;
+        }
+
+        page.appendChild(block.node.cloneNode(true));
+      }
+
+      function isPageOverflowing(page) {
+        return page.scrollHeight > page.clientHeight + 1;
+      }
+
+      function tryAppendGroup(page, group) {
+        const snapshot = Array.from(page.childNodes).map(function (node) {
+          return node.cloneNode(true);
+        });
+
+        group.forEach(function (block) {
+          appendFlowBlock(page, block);
+        });
+
+        if (!isPageOverflowing(page)) {
+          return true;
+        }
+
+        page.replaceChildren.apply(page, snapshot);
+        return false;
+      }
+
+      function validatePagesFit(pagesToCheck) {
+        pagesToCheck.forEach(function (paper) {
+          if (isPageOverflowing(paper)) {
+            throw createDiagnosticError("Page content exceeds the available page height.", {
+              pageId: paper.id,
+              clientHeight: paper.clientHeight,
+              scrollHeight: paper.scrollHeight
+            });
+          }
+        });
+      }
+
+      function paginateFlowContent() {
+        Array.from(paperStack.querySelectorAll("[data-generated-page]")).forEach(function (page) {
+          page.remove();
+        });
+
+        const groups = groupFlowBlocks(createFlowBlocks());
+        let page = null;
+
+        groups.forEach(function (group) {
+          if (!page) {
+            page = createContinuationPage();
+          }
+
+          if (tryAppendGroup(page, group)) {
+            return;
+          }
+
+          if (!page.children.length) {
+            throw createDiagnosticError("A content block is taller than a single PDF page.", {
+              pageId: page.id
+            });
+          }
+
+          page = createContinuationPage();
+          if (!tryAppendGroup(page, group)) {
+            throw createDiagnosticError("A content block is taller than a single PDF page.", {
+              pageId: page.id
+            });
+          }
+        });
+
+        papers = Array.from(paperStack.querySelectorAll(".paper"));
+        papers.forEach(function (paper, index) {
+          const pageNumber = index + 1;
+          paper.id = "page-" + pageNumber;
+          paper.dataset.page = String(pageNumber);
+          paper.setAttribute("aria-label", "Page " + pageNumber);
+        });
+
+        validatePagesFit(papers);
+        return papers;
       }
 
       function fitPreview() {
@@ -1329,6 +1549,7 @@
         try {
           resetPaperTransform();
           await waitForAssets();
+          papers = paginateFlowContent();
           await new Promise(function (resolve) {
             requestAnimationFrame(function () {
               requestAnimationFrame(resolve);
@@ -1342,14 +1563,17 @@
             compress: true
           });
 
-          for (let index = 0; index < papers.length; index += 1) {
-            setStatus("Generating PDF (" + (index + 1) + "/" + PAGE_COUNT + ")...", false);
+          const pageCount = papers.length;
+          for (let index = 0; index < pageCount; index += 1) {
+            setStatus("Generating PDF (" + (index + 1) + "/" + pageCount + ")...", false);
             const canvas = await capturePage(papers[index]);
             const imageData = canvas.toDataURL("image/jpeg", 0.98);
             if (index > 0) {
               pdf.addPage();
             }
             pdf.addImage(imageData, "JPEG", 0, 0, 210, 297, undefined, "FAST");
+            canvas.width = 1;
+            canvas.height = 1;
           }
 
           const fileName = getPdfFileName();
@@ -1468,6 +1692,7 @@
           stage.hidden = false;
           renderConfig(modelConfig);
           await waitForAssets();
+          papers = paginateFlowContent();
           fitPreview();
           renderReady = true;
           downloadButton.disabled = false;
