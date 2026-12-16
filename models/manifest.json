@@ -37,6 +37,30 @@
         "3FM4 (6V4AH)"
       ]
     },
+    "6V4.5": {
+      "id": "6v4-5",
+      "file": "./models/6V4.5.json",
+      "aliases": [
+        "6V4.5",
+        "6v4.5"
+      ]
+    },
+    "6V4": {
+      "id": "6v4",
+      "file": "./models/6V4.json",
+      "aliases": [
+        "6V4",
+        "6v4"
+      ]
+    },
+    "6V7": {
+      "id": "6v7",
+      "file": "./models/6V7.json",
+      "aliases": [
+        "6V7",
+        "6v7"
+      ]
+    },
     "12V7": {
       "id": "12v7",
       "file": "./models/12V7.json",
@@ -101,12 +125,76 @@
         "12v9SX"
       ]
     },
+    "12V9Z": {
+      "id": "12v9Z",
+      "file": "./models/12V9Z.json",
+      "aliases": [
+        "12V9Z",
+        "12v9Z"
+      ]
+    },
+    "12V9WH": {
+      "id": "12v9WH",
+      "file": "./models/12V9WH.json",
+      "aliases": [
+        "12V9WH",
+        "12v9WH"
+      ]
+    },
     "12V4.5": {
       "id": "12v4-5",
       "file": "./models/12V4.5.json",
       "aliases": [
         "12V4.5",
         "12v4.5"
+      ]
+    },
+    "12V4.5-4": {
+      "id": "12v4-5-4",
+      "file": "./models/12V4.5-4.json",
+      "aliases": [
+        "12V4.5-4",
+        "12v4.5-4"
+      ]
+    },
+    "12V4.5-4WH": {
+      "id": "12v4-5-4WH",
+      "file": "./models/12V4.5-4WH.json",
+      "aliases": [
+        "12V4.5-4WH",
+        "12v4.5-4WH"
+      ]
+    },
+    "24V7Z": {
+      "id": "24v7Z",
+      "file": "./models/24V7Z.json",
+      "aliases": [
+        "24V7Z",
+        "24v7Z"
+      ]
+    },
+    "24V7-10": {
+      "id": "24v7-10",
+      "file": "./models/24V7-10.json",
+      "aliases": [
+        "24V7-10",
+        "24v7-10"
+      ]
+    },
+    "24V5": {
+      "id": "24v5",
+      "file": "./models/24V5.json",
+      "aliases": [
+        "24V5",
+        "24v5"
+      ]
+    },
+    "24V14": {
+      "id": "24v14",
+      "file": "./models/24V14.json",
+      "aliases": [
+        "24V14",
+        "24v14"
       ]
     },
     "24V7": {

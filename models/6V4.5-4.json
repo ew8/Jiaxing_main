@@ -4,9 +4,9 @@
   "pageTitle": "3FM4.5 (6V4.5-4AH)",
   "displayName": "3FM4.5 (6V4.5-4AH)",
   "model": "3FM4.5 (6V4.5-4AH)",
-  "declarationModelNo": "3-FM-4.5  6V4.5-4",
+  "declarationModelNo": "3-FM-4.5  6V4.5-4Ah",
   "nominalVoltage": "6V",
-  "ratedCapacity": "4.5Ah",
+  "ratedCapacity": "4Ah",
   "batterySize": "70x48x104",
   "batteryWeight": "0.64",
   "materials": {
