@@ -8,7 +8,7 @@
   "nominalVoltage": "12V",
   "ratedCapacity": "12Ah",
   "batterySize": "152x99x101",
-  "batteryWeight": "3.3",
+  "batteryWeight": "3.1",
   "materials": {
     "columns": [
       "Chemical Name",
