@@ -173,6 +173,14 @@
         "12v4.5-4WH"
       ]
     },
+    "18V7": {
+      "id": "18v7",
+      "file": "./models/18V7.json",
+      "aliases": [
+        "18V7",
+        "18v7"
+      ]
+    },
     "24V7Z": {
       "id": "24v7Z",
       "file": "./models/24V7Z.json",
